@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hello guys 👋
 
-<!--
-**sloppadev/sloppadev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am sloppa, i started doing things on my computer when i was 4 😭Ü
 
-Here are some ideas to get you started:
+So i really love to create slop myself as you can see in my nickname lol
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+also my favourite programming language is python :snake:
+
+## Hobbies 🔥
+
+I love Game Developement, Video Editing etc. 🎮
+
+I also have a youtube channel. Go take a look! :video_camera:
+
+## IRL 👀
+
+I dont really share my personal information online but i live in Türkiye and im 15 yo 📍
+## Goals 📌
+
+Im on my way to create a commercial "friendslop" game, I tried multiple times but still couldnt land on something.
+
+But im not going to stop trying.
